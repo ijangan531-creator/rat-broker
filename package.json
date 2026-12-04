@@ -1,0 +1,12 @@
+{
+  "name": "rat-broker",
+  "version": "1.0.0",
+  "description": "WebSocket Broker for RAT",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0"
+  }
+}
